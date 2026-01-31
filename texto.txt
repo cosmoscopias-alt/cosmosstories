@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #111;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo img {
+  height: 45px;
+}
+
+.logo p {
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+.hero {
+  padding: 90px 40px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.btn-whatsapp {
+  background: #f5c400; /* amarillo cálido */
+  color: #111;
+  padding: 16px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+.servicios-home {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+  padding: 60px 40px;
+}
+
+.card {
+  border: 1px solid #eee;
+  padding: 40px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.confianza {
+  padding: 60px 40px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.confianza h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.footer {
+  padding: 30px;
+  text-align: center;
+  font-size: 14px;
+  background: #111;
+  color: #fff;
+}
